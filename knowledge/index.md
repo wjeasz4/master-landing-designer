@@ -2,9 +2,22 @@
 
 ## Purpose
 
-`knowledge/` holds durable design principles and conceptual models that help Codex explain why landing-page decisions work. Knowledge should remain useful after a visual trend, framework, or tool has changed.
+`knowledge/` holds durable design principles and conceptual models that help the agent explain why landing-page decisions work. Knowledge should remain useful after a visual trend, framework, or tool has changed.
 
 This collection is the repository's explanatory layer. It describes forces such as attention, comprehension, trust, motivation, perceived effort, visual organization, reading behavior, accessibility, performance, and brand meaning.
+
+## Contents
+
+| Document | Read for |
+| --- | --- |
+| [attention-and-hierarchy](attention-and-hierarchy.md) | First screen, ranking, page length |
+| [message-and-copy](message-and-copy.md) | Headlines, body text, buttons, claims |
+| [typography](typography.md) | Typefaces, scale, measure, loading |
+| [color-and-contrast](color-and-contrast.md) | Palette, roles, states, legibility |
+| [space-and-composition](space-and-composition.md) | Grid, rhythm, density, responsive behavior |
+| [motion](motion.md) | Whether anything should move, and how |
+| [trust-and-persuasion](trust-and-persuasion.md) | Proof, objections, urgency, testimonials |
+| [originality-and-defaults](originality-and-defaults.md) | Visual direction and generic-looking results |
 
 ## What Belongs Here
 
@@ -36,7 +49,7 @@ Every document must answer all eight questions:
 5. **Psychological effect:** How might it affect attention, comprehension, trust, emotion, motivation, or perceived effort, and how strong is the evidence?
 6. **Common beginner mistakes:** Which superficial applications miss the principle?
 7. **Expert observations:** Which interactions, edge cases, or subtle signals matter in experienced practice?
-8. **Decision heuristics:** Which conditional rules help Codex choose without becoming recipes?
+8. **Decision heuristics:** Which conditional rules help the agent choose without becoming recipes?
 
 A document that cannot answer all eight questions is not ready for this collection.
 
@@ -52,7 +65,7 @@ Distinguish:
 
 Link claims to [references](../references/index.md) when external evidence or standards support them. State limitations and plausible counterexamples. Avoid certainty that exceeds the source.
 
-## How Codex Should Use This Collection
+## How the Agent Should Use This Collection
 
 Load a knowledge document only when a material decision needs its principle. Translate the principle into the current product and audience context. Do not copy its prior expression or treat its heuristic as an automatic answer.
 
