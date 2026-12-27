@@ -4,7 +4,16 @@
 
 `patterns/` holds reusable decision models for recurring landing-page problems. A pattern describes a tension, the forces that shape it, viable responses, and how context changes the choice.
 
-Patterns are not components, layouts, recipes, or guarantees. They help Codex compare options without erasing product specificity.
+Patterns are not components, layouts, recipes, or guarantees. They help the agent compare options without erasing product specificity.
+
+## Contents
+
+| Document | Read for |
+| --- | --- |
+| [opening-screen](opening-screen.md) | What the first screen does |
+| [page-argument](page-argument.md) | Which sections exist and in what order |
+| [proof](proof.md) | Which evidence to show and where |
+| [action-and-form](action-and-form.md) | The call to action, form, and its states |
 
 ## What Belongs Here
 
@@ -42,7 +51,7 @@ Every pattern should include:
 
 The underlying principles must satisfy the [Knowledge Document Contract](../knowledge/index.md), either within the pattern or through direct links.
 
-## How Codex Should Use This Collection
+## How the Agent Should Use This Collection
 
 Load a pattern after product and audience understanding identifies a recurring problem. Compare its forces with the current context. Use its options to improve a Decision Record, not to skip one.
 
