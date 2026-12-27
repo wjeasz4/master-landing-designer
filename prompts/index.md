@@ -2,9 +2,15 @@
 
 ## Purpose
 
-`prompts/` contains a deliberately small set of inquiry and review protocols that help Codex obtain missing evidence or examine a completed decision. The directory name reflects the repository structure; the collection is not a prompt library and has no growth target.
+`prompts/` contains a deliberately small set of inquiry and review protocols that help the agent obtain missing evidence or examine a completed decision. The directory name reflects the repository structure; the collection is not a prompt library and has no growth target.
 
 The value of a protocol is the quality of the decision it enables, not how reusable its wording appears.
+
+## Contents
+
+| Document | Read for |
+| --- | --- |
+| [product-and-audience-inquiry](product-and-audience-inquiry.md) | Facts only the owner knows are missing |
 
 ## What Belongs Here
 
@@ -40,7 +46,7 @@ Every protocol must state:
 
 Use the fewest questions needed to surface information that could materially change the direction. Do not burden users with questions whose answers will not affect a decision.
 
-## How Codex Should Use This Collection
+## How the Agent Should Use This Collection
 
 Load a protocol only after identifying a specific evidence gap or review need. Adapt wording to the user's context without changing the protocol's purpose. Ask one focused question at a time when possible.
 

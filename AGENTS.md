@@ -31,6 +31,7 @@ Before implementation:
 7. Synthesize the direction and resolve contradictions.
 8. Apply the complete Design Review Framework and constitutional compliance check.
 9. Generate code only after the direction passes both gates.
+10. Render the built page, audit it, look at it, and return failures to the decision that caused them.
 
 Ask focused questions when missing information could materially change a decision. Otherwise state a bounded assumption, its risk, and how it should be verified.
 

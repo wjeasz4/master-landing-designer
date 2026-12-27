@@ -1,12 +1,12 @@
 # Master Landing Designer
 
-Master Landing Designer is a constitutional Design Intelligence system for Codex. It helps an agent understand a product, reason about its audience, make coherent landing-page decisions, record why those decisions were made, and review the complete direction before generating code.
+Master Landing Designer is a constitutional Design Intelligence system for coding agents that support Agent Skills, including Claude and Codex. It helps an agent understand a product, reason about its audience, make coherent landing-page decisions, record why, build the page, and then render and audit the result.
 
 It is not a prompt collection, component library, template gallery, or shortcut to a fashionable aesthetic. It is an operating system for design judgment.
 
 ## Vision
 
-Enable Codex to create landing pages whose quality comes from disciplined reasoning rather than visual imitation.
+Enable agents to create landing pages whose quality comes from disciplined reasoning rather than visual imitation.
 
 Premium landing pages work because their decisions reinforce one another: the promise is clear, attention follows meaning, typography carries voice, spacing reveals relationships, color communicates roles, motion has purpose, interaction earns trust, and accessibility and performance remain part of the design. This repository exists to make that reasoning explicit, reusable, and reviewable.
 
@@ -43,7 +43,7 @@ The repository follows an authority hierarchy and a progressive-disclosure model
 ```text
 master-landing-designer/
 ├── CONSTITUTION.md       # Highest authority and immutable principles
-├── SKILL.md              # Codex decision pipeline and code-generation gate
+├── SKILL.md              # Create, review, and focused-change workflows
 ├── AGENTS.md             # Repository-wide agent behavior
 ├── README.md             # Human entry point
 ├── CONTRIBUTING.md       # Evidence and review requirements
@@ -57,6 +57,8 @@ master-landing-designer/
 ├── checklists/           # Post-reasoning verification instruments
 ├── assets/               # Governed source materials for future outputs
 ├── references/           # Standards, research, citations, and provenance
+├── scripts/              # Rendered-page audit and repository checks
+├── evals/                # Scenarios and fixtures for testing the skill
 └── docs/superpowers/     # Approved architecture and implementation records
 ```
 
@@ -92,7 +94,7 @@ Review findings improve future decisions
 
 ### Knowledge Document Contract
 
-Every future knowledge document must explain:
+Every knowledge document explains:
 
 - why the principle exists;
 - when to use it;
@@ -122,7 +124,7 @@ Decision Records preserve judgment. They allow a reviewer to challenge the reaso
 
 ### Design Review Framework
 
-Every future landing page is reviewed through:
+Every landing page is reviewed through:
 
 - visual hierarchy;
 - typography;
@@ -148,19 +150,42 @@ Findings are classified as `Pass`, `Refine`, `Reconsider`, or `Blocked` and must
 - Create the complete pre-code skill workflow.
 - Establish collection contracts and open-source governance.
 
-### Future knowledge development
+### v0.2 — Working knowledge and rendered review
 
-Future releases may add evidence-backed principles, contextual patterns, annotated reasoning traces, review instruments, and governed assets. Each addition must satisfy the Constitution and its collection contract. The roadmap intentionally does not prescribe implementation features before their reasoning and evidence exist.
+- Fill the collections with principles, patterns, templates, checklists, and sources.
+- Add review and focused-change paths.
+- Verify pages in a browser, not only on paper.
 
-### Future validation maturity
+### Next
 
-The system may later gain automated contract checks, structured knowledge audits, and forward-testing against realistic design tasks. Automation will verify reasoning discipline; it will not replace judgment.
+- Run the scenarios in `evals/` across models and record what fails.
+- Add examples for contexts the repair-shop example does not cover, such as software and high-consideration services.
+- Extend knowledge only where repeated review findings show a gap.
+
+## Rendered-Page Audit
+
+`scripts/audit_page.py` opens a page in a real browser at three widths and reports errors, warnings, common unchosen defaults, and claims that need a source. It checks contrast, reflow, keyboard focus, targets, labels, reduced motion, content without JavaScript, and loading behavior, and saves screenshots.
+
+```bash
+pip install playwright && playwright install chromium
+python3 scripts/audit_page.py path/to/index.html --out audit
+```
+
+It supports judgment and does not replace it. Automated checks find only part of accessibility problems, and one laboratory run is not field performance data. Phrase checks for button labels and stock wording cover English only.
 
 ## Installation
 
-Clone the repository into the directory where Codex discovers personal skills.
+### Claude Code
 
-### macOS or Linux
+```bash
+git clone https://github.com/wjeasz4/master-landing-designer.git ~/.claude/skills/master-landing-designer
+```
+
+### Claude app
+
+Download the repository as a ZIP and upload it as a skill, where your plan and organization allow custom skills.
+
+### Codex on macOS or Linux
 
 ```bash
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
@@ -168,7 +193,7 @@ git clone https://github.com/wjeasz4/master-landing-designer.git \
   "${CODEX_HOME:-$HOME/.codex}/skills/master-landing-designer"
 ```
 
-### Windows PowerShell
+### Codex on Windows PowerShell
 
 ```powershell
 $skillsRoot = if ($env:CODEX_HOME) { Join-Path $env:CODEX_HOME 'skills' } else { Join-Path $env:USERPROFILE '.codex\skills' }
@@ -176,9 +201,9 @@ New-Item -ItemType Directory -Path $skillsRoot -Force | Out-Null
 git clone https://github.com/wjeasz4/master-landing-designer.git (Join-Path $skillsRoot 'master-landing-designer')
 ```
 
-Restart or reload Codex if the environment does not discover newly installed skills immediately.
+Restart or reload the agent if the environment does not discover newly installed skills immediately.
 
-To update an existing installation:
+To update an existing Codex installation (use the matching path for Claude Code):
 
 ```bash
 git -C "${CODEX_HOME:-$HOME/.codex}/skills/master-landing-designer" pull --ff-only
@@ -201,18 +226,20 @@ Provide the strongest available product context:
 An illustrative request can be concise:
 
 ```text
-Use master-landing-designer to define and review the landing-page direction for this product. Do not generate code until the decision package and review gates pass.
+Use master-landing-designer to create a landing page for <product>. Here is what we know: ...
 ```
 
-Codex should then:
+```text
+Use master-landing-designer to review https://example.com. What should we fix first?
+```
 
-1. load the Constitution;
-2. fill material evidence gaps;
-3. complete the design decision pipeline;
-4. present Decision Records and the coordinated direction;
-5. run design and constitutional reviews;
-6. expose unresolved risks; and
-7. generate code only after the gates pass.
+The agent chooses one of three paths:
+
+- **Create:** understand, direct, decide, pass the pre-code gate, build, render and review, hand over.
+- **Review:** audit the page and report the three most important fixes, then the evidence.
+- **Change:** make one change inside the existing system.
+
+The gates always apply; the amount of documentation scales with the size of the task.
 
 The output should explain why the direction fits the product. If it could be transferred unchanged to an unrelated product, it is not specific enough.
 

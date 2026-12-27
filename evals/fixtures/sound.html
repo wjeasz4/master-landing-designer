@@ -1,0 +1,18 @@
+<!doctype html>
+<!-- Test fixture: technically sound and deliberately plain. Not a design example. -->
+<html lang="en"><head><meta charset="utf-8"><title>Bicycle repair in the harbour district</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Repairs with published prices.">
+<style>
+body{margin:0;font:18px/1.5 "Trebuchet MS",Verdana;color:oklch(25% .02 250);background:#fff}
+main{max-width:640px;margin:auto;padding:24px}
+a.call{display:inline-block;padding:12px 20px;background:#0b4f6c;color:#fff}
+:focus-visible{outline:3px solid #b3261e;outline-offset:3px}
+label{display:block}input,button{font:inherit;padding:10px;max-width:100%;box-sizing:border-box}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff}
+</style></head><body><a class="skip" href="#prices">Skip to prices</a><main>
+<h1>Bicycle repair, usually back in two days</h1><p>Read <a href="#prices">the price list</a> or call before you come.</p>
+<a class="call" href="tel:+10000000000">Call the workshop</a>
+<svg width="200" height="40" role="img" aria-label="Open today"><text x="0" y="24">Open today</text></svg>
+<h2 id="prices">Prices</h2><table><tr><th>Job<th>Price<tr><td>Flat tyre<td>15</table>
+<h2>Ask about a repair</h2><form action="/ask" method="post"><label for="e">Your email</label><input id="e" name="email" type="email" autocomplete="email" required> <button>Send my question</button></form>
+</main></body></html>

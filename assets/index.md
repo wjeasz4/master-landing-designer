@@ -2,7 +2,7 @@
 
 ## Purpose
 
-`assets/` will hold governed source materials used in future outputs. The foundation contains no production assets; this index defines the conditions any future asset must meet before inclusion.
+`assets/` will hold governed source materials used in future outputs. It currently contains no production assets; this index defines the conditions any future asset must meet before inclusion.
 
 An asset is not neutral. It affects originality, meaning, accessibility, performance, licensing, and brand consistency.
 
@@ -39,7 +39,7 @@ Every asset contribution must document:
 9. optimization decisions; and
 10. the Decision Record or design rationale authorizing its use.
 
-## How Codex Should Use This Collection
+## How the Agent Should Use This Collection
 
 Select assets only after visual language, composition, accessibility, and performance decisions exist. Verify the asset record before use. Prefer product-specific meaning over generic decoration.
 

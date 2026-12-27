@@ -6,6 +6,13 @@
 
 Checklists support consistency where omissions are costly, especially in constitutional compliance, accessibility, performance, Decision Records, and design review.
 
+## Contents
+
+| Document | Read for |
+| --- | --- |
+| [pre-code-gate](pre-code-gate.md) | Before writing page code |
+| [rendered-page](rendered-page.md) | After each complete build |
+
 ## What Belongs Here
 
 - constitutional compliance checks;
@@ -41,7 +48,7 @@ Every checklist must state:
 
 Write checks as observable questions. “Looks premium” is not verifiable. “Does the primary action remain distinguishable without relying on color alone?” is reviewable.
 
-## How Codex Should Use This Collection
+## How the Agent Should Use This Collection
 
 Use a checklist only after the relevant reasoning and strategy exist. Record evidence for each material finding. Trace failure back to the earliest decision capable of resolving it.
 

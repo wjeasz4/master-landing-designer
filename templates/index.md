@@ -6,6 +6,14 @@
 
 A template is useful when structure prevents omission. It is harmful when it turns judgment into form-filling.
 
+## Contents
+
+| Document | Read for |
+| --- | --- |
+| [design-direction](design-direction.md) | Direction for a page, saved as `DESIGN.md` |
+| [decision-record](decision-record.md) | One material decision |
+| [review-report](review-report.md) | Critique of an existing or built page |
+
 ## What Belongs Here
 
 - Decision Record structures;
@@ -53,7 +61,7 @@ Every template must explain:
 - what a complete artifact looks like without using filler content; and
 - how the artifact enters review and future learning.
 
-## How Codex Should Use This Collection
+## How the Agent Should Use This Collection
 
 Select a template only after identifying the reasoning artifact needed. Complete it with product-specific evidence. Remove irrelevant optional fields instead of filling them with vague text.
 

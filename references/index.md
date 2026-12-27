@@ -6,6 +6,12 @@
 
 References make evidence inspectable. They do not become recommendations until their relevance, limitations, and context are reasoned through.
 
+## Contents
+
+| Document | Read for |
+| --- | --- |
+| [sources](sources.md) | Check the strength and limits of a cited claim |
+
 ## What Belongs Here
 
 - authoritative accessibility and web standards;
@@ -54,7 +60,7 @@ Reference notes should identify:
 
 Avoid citing a source for a broader claim than it supports.
 
-## How Codex Should Use This Collection
+## How the Agent Should Use This Collection
 
 Load references when a material claim needs support, a standard defines a requirement, or uncertainty could change a decision. Translate evidence into the current context and label inference explicitly.
 

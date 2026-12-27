@@ -1,6 +1,6 @@
 # Contributing to Master Landing Designer
 
-Thank you for helping build a rigorous design operating system for Codex. Contributions should strengthen judgment, not increase document count.
+Thank you for helping build a rigorous design operating system for coding agents. Contributions should strengthen judgment, not increase document count.
 
 ## Before You Contribute
 
@@ -110,9 +110,10 @@ Before requesting review:
 2. Confirm required headings and repository contracts are present.
 3. Check internal links and cited sources.
 4. Scan for unfinished text, filler, unsupported absolutes, and contradictory guidance.
-5. Run the Codex skill validator when `SKILL.md` changes.
-6. Run `git diff --check`.
-7. Confirm no secrets, generated output, dependency folders, or local workspace artifacts are included.
+5. Run `python3 scripts/check_repo.py`; it checks frontmatter, contracts, and internal links.
+6. Run `python3 scripts/test_audit.py` when the page audit changes.
+7. Run `git diff --check`.
+8. Confirm no secrets, generated output, dependency folders, or local workspace artifacts are included.
 
 Document the checks and their results in the pull request.
 

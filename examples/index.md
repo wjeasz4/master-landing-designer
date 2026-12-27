@@ -6,6 +6,12 @@
 
 Examples teach transfer, not imitation.
 
+## Contents
+
+| Document | Read for |
+| --- | --- |
+| [repair-shop-booking](repair-shop-booking.md) | See how evidence becomes a direction, and what would change it |
+
 ## What Belongs Here
 
 - product and audience evidence relevant to a bounded decision;
@@ -42,7 +48,7 @@ Every example should make these elements visible:
 
 Redact or fictionalize confidential information without weakening the reasoning. Label constructed examples clearly.
 
-## How Codex Should Use This Collection
+## How the Agent Should Use This Collection
 
 Load examples to understand a reasoning pattern, not to borrow an expression. Compare the example's context with the current task. State the meaningful differences before reusing any heuristic.
 
